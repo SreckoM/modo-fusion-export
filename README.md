@@ -12,8 +12,9 @@ without lens distortion.
 ## Install
 
 The kit lives in `~/.luxology/Kits/fusion_export`, which both Modo versions
-load at startup. Restart Modo. A **Fusion** button then appears at the right
-end of the mode bar, next to fSpy.
+load at startup. Restart Modo. **Fusion...** then appears in the **wwTools**
+popover (the **ww** button in the mode bar, top right; kit
+[ww_tools](https://github.com/SreckoM/modo-ww-tools)).
 
 ## Use
 
