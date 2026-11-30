@@ -11,10 +11,39 @@ without lens distortion.
 
 ## Install
 
-The kit lives in `~/.luxology/Kits/fusion_export`, which both Modo versions
-load at startup. Restart Modo. **Fusion...** then appears in the **wwTools**
-popover (the **ww** button in the mode bar, top right; kit
-[ww_tools](https://github.com/SreckoM/modo-ww-tools)).
+Clone or copy this repository into Modo's user kits folder as `fusion_export`
+and restart Modo:
+
+* Linux: `~/.luxology/Kits/fusion_export`
+* Windows: `%APPDATA%\Luxology\Kits\fusion_export`
+* macOS: `~/Library/Application Support/Luxology/Kits/fusion_export`
+
+For example, on Linux:
+
+    git clone https://github.com/SreckoM/modo-fusion-export ~/.luxology/Kits/fusion_export
+
+Linux is where it was developed and tested. Windows and macOS should work
+because the kit is plain Python, but haven't been tried.
+
+### Starting the exporter
+
+The exporter's options live in a small popover. Open it from any of these:
+
+* **Command line** (the field at the bottom of the Modo window, or the
+  **Command History** palette): type
+
+      attr.formPopover {81463500101:sheet}
+
+* **A key:** **System ▸ Input Editor**, pick a key, and assign that same
+  command to it.
+* **A button:** in **System ▸ Form Editor**, add a command control with that
+  command to any toolbar or form.
+
+`fusion.export` on its own skips the popover: it uses the current options and
+opens a file browser.
+
+If you also use my wwTools kit, **Fusion...** appears in its popover (the
+**ww** button in the mode bar, top right).
 
 ## Use
 
@@ -113,3 +142,7 @@ plate, copy `<camera>_Lens` and set its Mode to Undistort.
   with no Modo dependencies.
 * `lxserv/fusion_export_cmds.py` contains the Modo commands.
 * `tests/test_core.py` runs with `python3 tests/test_core.py`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
